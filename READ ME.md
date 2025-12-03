@@ -1,0 +1,1 @@
+Game was changed to be a wordle, previous game was too complex to make and create
